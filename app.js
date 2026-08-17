@@ -57,8 +57,11 @@ function normalizePhone(phone) {
 function getWhatsAppLink(phone, display) {
     if (!phone) return null;
     const normalized = normalizePhone(phone);
-    const message = encodeURIComponent(`¡Ya está tu auto! 🚗 ${display}`);
-    return `https://wa.me/${normalized}?text=${message}`;
+    const name = display.split(' ')[0];
+    const message = name ?
+        `Hola ${name}, ya está listo tu auto. Pasalo a buscar cuando quieras.` :
+        `Ya está listo tu auto. Pasalo a buscar cuando quieras.`;
+    return `https://wa.me/${normalized}?text=${encodeURIComponent(message)}`;
 }
 
 function formatTime(date) {
