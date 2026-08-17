@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavadero - Cola de Autos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Lavadero</h1>
+        <button id="addCar" class="btn-add">+ Auto</button>
+    </header>
+
+    <main>
+        <section class="queue-section" id="waiting">
+            <h2>Esperando <span class="count">0</span></h2>
+            <div class="car-list" id="waitingList"></div>
+        </section>
+
+        <section class="queue-section" id="washing">
+            <h2>Lavando <span class="count">0</span></h2>
+            <div class="car-list" id="washingList"></div>
+        </section>
+
+        <section class="queue-section" id="ready">
+            <h2>Listo <span class="count">0</span></h2>
+            <div class="car-list" id="readyList"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
